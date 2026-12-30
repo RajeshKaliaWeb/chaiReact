@@ -1,5 +1,5 @@
 import React from 'react'
-import ad22 from '../../assets/images/ad22.jpg'
+import ad22 from '../../assets/images/ad22.webp'
 import { NavLink } from 'react-router'
 
 function Header() {
@@ -8,12 +8,12 @@ function Header() {
     <header className="w-[95%] md:w-[90%] lg:w-4/5 mx-auto">
         <div className="my-4 flex flex-col md:flex-row md:items-center gap-4">
             <div className="group flex w-full md:w-2/5 text-[25px] md:text-3xl lg:text-[40px] font-bold uppercase">
-                <span className="text-[#e62e00] group-hover:text-[#0059ff] transition-colors duration-500">A</span>
-                <span className="text-[#e62e00] group-hover:text-[#15ff00] transition-colors duration-500">l</span>
-                <span className="text-[#0059ff] group-hover:text-[#e62e00] transition-colors duration-500">s</span>
-                <span className="text-[#0059ff] group-hover:text-[#ff00b3] transition-colors duration-500">i</span>
-                <span className="text-[#0056f5] group-hover:text-[#ffd000] transition-colors duration-500">a</span>
-                <span className="text-[#0059ff] group-hover:text-[#0059ff] transition-colors duration-500">m</span>
+                <span className="text-[#e62e00] group-hover:text-[#0059ff] transition-colors duration-500">R</span>
+                <span className="text-[#e62e00] group-hover:text-[#15ff00] transition-colors duration-500">A</span>
+                <span className="text-[#0059ff] group-hover:text-[#e62e00] transition-colors duration-500">J</span>
+                <span className="text-[#0059ff] group-hover:text-[#ff00b3] transition-colors duration-500">E</span>
+                <span className="text-[#0056f5] group-hover:text-[#ffd000] transition-colors duration-500">S</span>
+                <span className="text-[#0059ff] group-hover:text-[#0059ff] transition-colors duration-500">H</span>
                 <span className="text-[#ff00b3] group-hover:text-[#ff7300] transition-colors duration-500">w</span>
                 <span className="text-[#ff00b3] group-hover:text-[#15ff00] transition-colors duration-500">o</span>
                 <span className="text-[#ff00b3] group-hover:text-[#ff00b3] transition-colors duration-500">r</span>
@@ -57,6 +57,20 @@ function Header() {
                         `inline-block text-white text-xs sm:text-[15px] md:text-lg lg:text-xl mx-1.5 sm:mx-2.5 md:mx-4 lg:mx-5 py-1.5 ${isActive ? "border-white" : "border-transparent"} border-y-4 border-transparent hover:border-white transition`
                     }>Github</NavLink>
                 </li>
+                <li>
+                    <NavLink to="blog" 
+                    className={({isActive})=>
+                        `inline-block text-white text-xs sm:text-[15px] md:text-lg lg:text-xl mx-1.5 sm:mx-2.5 md:mx-4 lg:mx-5 py-1.5 ${isActive ? "border-white" : "border-transparent"} border-y-4 border-transparent hover:border-white transition`
+                    }>Blog</NavLink>
+                </li>
+                <li>
+                    <NavLink to="shop" 
+                    className={({isActive})=>
+                        `inline-block text-white text-xs sm:text-[15px] md:text-lg lg:text-xl mx-1.5 sm:mx-2.5 md:mx-4 lg:mx-5 py-1.5 ${isActive ? "border-white" : "border-transparent"} border-y-4 border-transparent hover:border-white transition`
+                    }>Shop</NavLink>
+                </li>
+                <li><NavLink to="/cart" className="inline-block text-white px-3 py-2">Cart</NavLink></li>
+                <li><NavLink to="/login" className="inline-block text-white px-3 py-2">My Account</NavLink></li>
             </ul>
         </nav>
     </header>

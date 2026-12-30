@@ -1,5 +1,5 @@
 import React from 'react'
-import siam from '../../assets/images/profile.jpg'
+import siam from '../../assets/images/profile.webp'
 
 function About() {
   return (
