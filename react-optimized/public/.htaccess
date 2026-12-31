@@ -1,0 +1,16 @@
+# React frontend at /projects/g2/reactwp/ (Apache / LiteSpeed).
+DirectoryIndex index.html index.php
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /projects/g2/reactwp/
+
+    # Do not route WordPress or missing static assets through React.
+    RewriteRule ^wp(?:/|$) - [L]
+    RewriteRule ^assets(?:/|$) - [L]
+
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    RewriteRule ^ index.html [L]
+</IfModule>
